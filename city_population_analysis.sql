@@ -25,7 +25,7 @@ Oceania: 19 countries
 The Americas: 55 countries
 */
 
--- Comparision of the average mega-city population across continents
+-- Comparison of the average mega-city population across continents
 
 SELECT c.continent, ROUND(AVG(m.population), 0) AS 'average_mega_city_population'
 FROM mega_cities m
